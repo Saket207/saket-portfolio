@@ -1,33 +1,59 @@
 .about-section {
-  display: flex;
+  display: flex !important;
   align-items: center;
-  justify-content: left;
+  justify-content: flex-end !important;
+  /* Move to the right side of the character */
   place-items: center;
   position: relative;
-  opacity: 1;
+  opacity: 1 !important;
+  visibility: visible !important;
+  min-height: 100vh;
   height: auto;
-  width: var(--cWidth);
+  width: 100% !important;
   margin: auto;
+  padding: 100px 0;
+  z-index: 20 !important;
+  background-color: var(--backgroundColor);
 }
+
 .about-me {
-  padding: 50px 0px;
-  padding-bottom: 0;
-  width: 500px;
-  max-width: calc(100% - 15px);
+  padding: 50px;
+  width: 100%;
+  max-width: 800px;
+  margin-right: 10%;
+  /* Give space on the right */
+  position: relative;
+  z-index: 21 !important;
+  opacity: 1 !important;
 }
+
 .about-me h3 {
   font-size: 25px;
   text-transform: uppercase;
-  letter-spacing: 7px;
+  letter-spacing: 2px;
+  /* Reduced for better spacing */
   font-weight: 400;
   color: var(--accentColor);
+  opacity: 1 !important;
+  margin-bottom: 30px;
 }
 
 .about-me p {
-  font-size: 33px;
-  font-weight: 600;
-  line-height: 36px;
-  letter-spacing: 1px;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.6;
+  letter-spacing: 0.5px;
+  white-space: pre-wrap;
+  margin-top: 20px;
+  color: #ffffff;
+  /* Brighter white */
+  opacity: 1 !important;
+  /* Ensure it's never dim */
+}
+
+.split-space {
+  display: inline-block;
+  min-width: 0.3em;
 }
 
 @media only screen and (min-width: 600px) {
@@ -35,16 +61,19 @@
     justify-content: center;
   }
 }
+
 @media only screen and (min-width: 768px) {
   .about-me {
     width: 500px;
     max-width: calc(100% - 70px);
     transform: translateY(0%);
   }
+
   .about-section {
     opacity: 1;
   }
 }
+
 @media only screen and (min-width: 1025px) {
   .about-section {
     width: var(--cWidth);
@@ -54,18 +83,21 @@
     padding: 0px;
     opacity: 1;
   }
+
   .about-me {
     padding: 0px;
     width: 50%;
   }
+
   .about-me p {
-    font-size: 1.9vw;
-    line-height: 2.3vw;
+    font-size: 1.5rem;
+    line-height: 1.6;
   }
 }
+
 @media only screen and (min-width: 1950px) {
   .about-me p {
-    font-size: 2.5rem;
-    line-height: 2.7rem;
+    font-size: 1.5rem;
+    line-height: 1.6;
   }
 }

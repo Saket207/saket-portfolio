@@ -1,105 +1,133 @@
 export const config = {
     developer: {
-        name: "Huzaif",
-        fullName: "Huzaif Ahmed",
-        title: "Full Stack Developer",
-        description: "Full-stack builder creating digital experiences that respect humans and scale with clarity. Accessibility is my north star."
+        name: "Saket",
+        fullName: "Saket Kumar",
+        title: "Cybersecurity & Blockchain Student | Full-Stack & DApp Developer",
+        description: "Engineering trust-first software systems using Blockchain, security principles, and modern full-stack development."
     },
     social: {
-        github: "huzaifahmedz",
-        email: "dev.huzaif@gmail.com",
-        location: "India"
+        github: "Saket207",
+        email: "saketk207@gmail.com",
+        location: "Bangalore, Karnataka, India"
     },
     about: {
         title: "About Me",
-        description: "Full-stack builder creating digital experiences that respect humans and scale with clarity. Accessibility is my north star. I specialize in building modern web applications with React, Node.js, and cutting-edge technologies."
+        description: "Computer Science undergraduate specializing in Cybersecurity and Blockchain at Dayananda Sagar College of Engineering. I build secure, trust-focused software including decentralized applications, verification systems, and full-stack platforms. Actively involved in project-based learning and technical events, with strong interests in blockchain security and verifiable digital systems."
     },
     experiences: [
         {
-            position: "Frontend Developer",
-            company: "SelectSkillSet",
+            position: "Student Software Developer",
+            company: "Academic, Hackathon & Open-Source Projects",
             period: "2024 - Present",
-            location: "Remote",
-            description: "Developing modern, responsive frontend applications with focus on user experience and performance. Working with cutting-edge technologies to build scalable web solutions.",
+            location: "Bangalore, India",
+            description: "Actively designed, developed, and maintained multiple production-style software systems with a strong emphasis on blockchain security, verification, and scalable full-stack architecture.",
             responsibilities: [
-                "Building responsive and interactive user interfaces using React and Next.js",
-                "Implementing modern UI/UX designs with TailwindCSS and Framer Motion",
-                "Optimizing application performance and ensuring cross-browser compatibility",
-                "Collaborating with design and backend teams to deliver high-quality features"
+                "Architected decentralized applications using Solidity and Ethereum testnets",
+                "Implemented cryptographic hashing and immutable audit logs for verification systems",
+                "Developed full-stack platforms with React, Node.js, Firebase, and TypeScript",
+                "Integrated wallet-based authentication and message signing using MetaMask and EIP standards",
+                "Applied cybersecurity concepts such as integrity, non-repudiation, and trust modeling",
+                "Participated in college technical events, team-based development, and rapid prototyping challenges"
             ],
-            technologies: ["React", "Next.js", "TailwindCSS", "JavaScript", "Framer Motion", "TypeScript"]
-        },
-        {
-            position: "Full Stack Developer",
-            company: "Tekisky",
-            period: "2023 - 2024",
-            location: "Remote",
-            description: "Developed and maintained full-stack web applications, working on both frontend and backend systems. Collaborated with cross-functional teams to deliver robust software solutions.",
-            responsibilities: [
-                "Developed and maintained full-stack web applications using React, Node.js, and MongoDB",
-                "Implemented RESTful APIs and integrated third-party services",
-                "Built responsive user interfaces and optimized application performance",
-                "Worked on database design and backend architecture"
-            ],
-            technologies: ["React", "Node.js", "MongoDB", "Express", "JavaScript", "MERN Stack"]
+            technologies: [
+                "JavaScript",
+                "TypeScript",
+                "React",
+                "Node.js",
+                "Firebase",
+                "Solidity",
+                "Ethereum",
+                "Ethers.js",
+                "Hardhat"
+            ]
         }
     ],
     projects: [
         {
             id: 1,
-            title: "AI-Powered Code Review Assistant",
-            category: "Full Stack",
-            technologies: "Python, TensorFlow, React, FastAPI, PostgreSQL, Docker",
-            image: "/images/project-1.webp"
+            title: "Chain of Custody (Blockchain CoC)",
+            category: "Blockchain Security & Audit Infrastructure",
+            technologies: "React, Node.js, Solidity, EIP-712, Hardhat, MetaMask",
+            image: "/images/chain-of-custody.png",
+            link: "https://github.com/Saket207/Chain-of-Custody"
         },
         {
             id: 2,
-            title: "Real-time Collaborative Whiteboard",
-            category: "Full Stack",
-            technologies: "TypeScript, WebRTC, Socket.io, Canvas API, Node.js, Redis",
-            image: "/images/project-2.webp"
+            title: "TrustLedger",
+            category: "Decentralized Certificate Verification System",
+            technologies: "Solidity, Ethers.js, SHA-256, Sepolia Testnet",
+            image: "/images/trustledger.png",
+            link: "https://github.com/Saket207/TrustLedger"
         },
         {
             id: 3,
-            title: "Blockchain Voting System",
-            category: "Full Stack",
-            technologies: "Solidity, Web3.js, React, Ethereum, IPFS, MetaMask",
-            image: "/images/project-3.webp"
+            title: "Numerano (PhestoMatrix)",
+            category: "Official Mathematics Club & Flagship Festival Platform",
+            technologies: "React, Firebase, GSAP, Interactive UI",
+            image: "/images/numerano.png",
+            link: "https://github.com/Saket207/quest-for-teamid"
         },
         {
             id: 4,
-            title: "Cloud Infrastructure Dashboard",
-            category: "Full Stack",
-            technologies: "Go, Kubernetes, Grafana, Prometheus, Terraform, React",
-            image: "/images/project-4.webp"
+            title: "Logic Gate Simulator",
+            category: "Interactive Logic Circuit Prototyping Tool",
+            technologies: "React, Firebase, Real-Time Simulation",
+            image: "/images/logic-gate-simulator.png",
+            link: "https://github.com/Saket207/LogicLab-Pro-"
         },
         {
             id: 5,
-            title: "Neural Network Visualizer",
-            category: "Full Stack",
-            technologies: "Python, TensorFlow.js, D3.js, Next.js, WebGL, TypeScript",
-            image: "/images/project-5.webp"
+            title: "GrainLoop",
+            category: "Farmer-to-Consumer Digital Marketplace",
+            technologies: "React, Node.js, Firebase Backend",
+            image: "/images/grainloop.png",
+            link: "https://github.com/Saket207/GrainLoop"
         }
     ],
     contact: {
-        email: "dev.huzaif@gmail.com",
-        github: "https://github.com/huzaifahmedz",
-        linkedin: "https://www.linkedin.com",
-        twitter: "https://x.com",
-        instagram: "https://www.instagram.com"
+        email: "saketk207@gmail.com",
+        github: "https://github.com/Saket207",
+        linkedin: "https://www.linkedin.com/in/saketkumar207/"
     },
     skills: {
         develop: {
             title: "DEVELOP",
-            description: "Full-stack development with modern web technologies",
-            details: "Building scalable web applications using React, Node.js, and cutting-edge frameworks. Specializing in creating responsive, performant, and accessible user interfaces.",
-            tools: ["JavaScript", "TypeScript", "React", "Next.js", "Node.js", "Express.js", "MongoDB", "TailwindCSS", "Framer Motion", "Three.js"]
+            description: "Security-first, decentralized, and scalable software engineering",
+            details: "Hands-on experience designing and implementing full-stack and blockchain-based systems. Comfortable working across smart contracts, backend services, frontend interfaces, and cryptographic verification flows. Strong focus on system integrity, auditability, and real-world usability.",
+            tools: [
+                "JavaScript",
+                "TypeScript",
+                "React",
+                "HTML",
+                "CSS",
+                "Node.js",
+                "Firebase",
+                "Solidity",
+                "Ethereum",
+                "Ethers.js",
+                "Hardhat",
+                "MetaMask",
+                "EIP-712",
+                "SHA-256",
+                "Git",
+                "GitHub",
+                "Linux",
+                "VS Code",
+                "REST APIs"
+            ]
         },
         design: {
             title: "DESIGN",
-            description: "UI/UX design and modern web interfaces",
-            details: "Creating beautiful and intuitive user experiences with focus on accessibility and user-centered design principles.",
-            tools: ["UI Design", "UX Design", "Figma", "Photoshop", "Motion Design", "Responsive Design", "Accessibility", "Prototyping"]
+            description: "Minimal, purposeful, and system-oriented UI/UX design",
+            details: "Experienced in designing clean, functional interfaces for complex technical systems. Focus on clarity, responsiveness, and reducing cognitive load for users interacting with secure and decentralized platforms.",
+            tools: [
+                "UI/UX Fundamentals",
+                "Figma",
+                "Responsive Design",
+                "Wireframing",
+                "Component-Based Design",
+                "Design Systems"
+            ]
         }
     }
 };

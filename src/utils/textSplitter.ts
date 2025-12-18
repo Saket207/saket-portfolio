@@ -49,7 +49,7 @@ export class TextSplitter {
   private splitChars(element: Element) {
     const text = element.textContent || "";
     const chars = text.split("");
-    
+
     element.innerHTML = chars
       .map((char) => {
         if (char === " ") {
@@ -71,9 +71,8 @@ export class TextSplitter {
 
     element.innerHTML = words
       .map((word) => {
-        if (word.trim().length === 0) {
-          return word; // Preserve whitespace
-        }
+        if (word === " ") return '<span class="split-space"> </span>';
+        if (word.trim().length === 0) return `<span class="split-space">${word}</span>`; // Preserve other whitespace wrapped in span
         return `<span class="split-word">${word}</span>`;
       })
       .join("");
@@ -96,7 +95,7 @@ export class TextSplitter {
   private splitLines(element: Element, linesClass: string) {
     // Use requestAnimationFrame to ensure layout is complete
     requestAnimationFrame(() => {
-      const items = element.querySelectorAll(".split-word, .split-char");
+      const items = element.querySelectorAll(".split-word, .split-char, .split-space");
       if (items.length === 0) return;
 
       let currentLine: Element[] = [];

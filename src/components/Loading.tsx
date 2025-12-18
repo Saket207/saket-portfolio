@@ -10,28 +10,29 @@ const Loading = ({ percent }: { percent: number }) => {
   const [isLoaded, setIsLoaded] = useState(false);
   const [clicked, setClicked] = useState(false);
 
-  if (percent >= 100) {
-    setTimeout(() => {
+  useEffect(() => {
+    if (percent >= 100) {
+      // Instant transition once 100% is reached
       setLoaded(true);
-      setTimeout(() => {
-        setIsLoaded(true);
-      }, 1000);
-    }, 600);
-  }
+      setIsLoaded(true);
+    }
+  }, [percent]);
 
   useEffect(() => {
-    import("./utils/initialFX").then((module) => {
-      if (isLoaded) {
+    if (isLoaded) {
+      // Preload utils immediately
+      import("./utils/initialFX").then((module) => {
         setClicked(true);
+        // Minimal delay for visual continuity, then close
         setTimeout(() => {
           if (module.initialFX) {
             module.initialFX();
           }
           setIsLoading(false);
-        }, 900);
-      }
-    });
-  }, [isLoaded]);
+        }, 300); // Reduced from 900ms to 300ms for snappiness
+      });
+    }
+  }, [isLoaded, setIsLoading]);
 
   function handleMouseMove(e: React.MouseEvent<HTMLElement>) {
     const { currentTarget: target } = e;
@@ -45,9 +46,6 @@ const Loading = ({ percent }: { percent: number }) => {
   return (
     <>
       <div className="loading-header">
-        <a href="/#" className="loader-title" data-cursor="disable">
-          Logo
-        </a>
         <div className={`loaderGame ${clicked && "loader-out"}`}>
           <div className="loaderGame-container">
             <div className="loaderGame-in">
@@ -95,22 +93,25 @@ export default Loading;
 export const setProgress = (setLoading: (value: number) => void) => {
   let percent: number = 0;
 
+  // Faster initial load simulation
   let interval = setInterval(() => {
-    if (percent <= 50) {
-      let rand = Math.round(Math.random() * 5);
-      percent = percent + rand;
+    if (percent <= 70) {
+      // Jump faster in the beginning
+      let rand = Math.round(Math.random() * 15);
+      percent = Math.min(percent + rand, 70);
       setLoading(percent);
     } else {
       clearInterval(interval);
+      // Fast finish for the last chunk
       interval = setInterval(() => {
-        percent = percent + Math.round(Math.random());
+        percent = percent + Math.round(Math.random() * 5);
         setLoading(percent);
-        if (percent > 91) {
+        if (percent >= 98) {
           clearInterval(interval);
         }
-      }, 2000);
+      }, 50); // Reduced from 2000ms to 50ms
     }
-  }, 100);
+  }, 30); // Reduced from 100ms to 30ms
 
   function clear() {
     clearInterval(interval);
@@ -120,15 +121,16 @@ export const setProgress = (setLoading: (value: number) => void) => {
   function loaded() {
     return new Promise<number>((resolve) => {
       clearInterval(interval);
+      // Ultra-fast finish when actual assets are loaded
       interval = setInterval(() => {
         if (percent < 100) {
-          percent++;
-          setLoading(percent);
+          percent += 5; // Large increments to finish fast
+          setLoading(Math.min(percent, 100));
         } else {
           resolve(percent);
           clearInterval(interval);
         }
-      }, 2);
+      }, 10);
     });
   }
   return { loaded, percent, clear };
